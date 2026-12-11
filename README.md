@@ -35,6 +35,9 @@ Created using Streamlit and Plotly.
 - Netflix_Data_Analysis.ipynb
 - README.md
 - requirements.txt
+  
+##Live Streamlit Dashboard
+[https://netflix-data-analysis-esbzn3ujvuzt6faovexjdx.streamlit.app/](https://netflix-data-analysis-esbzn3ujvuzt6faovexjdx.streamlit.app/)
 
 ## Author
 Data Science Project
